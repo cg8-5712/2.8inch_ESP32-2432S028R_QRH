@@ -26,5 +26,4 @@ Maintain the display frame buffer: rendering a full frame in memory.
 
 Call user-provided driver callbacks: passing the pixel data from the buffer to the underlying
 
-More information in ![LGVL](https://docs.lvgl.io/master/intro/getting_started/)
-中文![LVGL](https://lvgl.100ask.net/master/index.html)
+More information in [LGVL](https://docs.lvgl.io/master/intro/getting_started/) [LVGL中文文档](https://lvgl.100ask.net/master/index.html)
